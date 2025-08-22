@@ -1,10 +1,13 @@
-1 - Criar o ambiente virtual
+1 - Clonar este repositório
+git clone https://github.com/melo172n/casterv1.git
+
+2 - Criar o ambiente virtual
 no bash : python -m venv venv
 
-2 - Ativar o ambiente virtual
+3 - Ativar o ambiente virtual
 venv\Scripts\activate
 
-3 - Instalar as dependências
+4 - Instalar as dependências
 pip install -r requirements.txt
 
 se usar poetry
